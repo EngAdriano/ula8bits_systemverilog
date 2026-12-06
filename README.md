@@ -57,7 +57,7 @@ Se o modelo oficial precisar de arquivos incluídos ou definições do fabricant
 ./run_simulacao.sh rtl --gui
 ```
 
-Com `--exaustivo` são 1.048.576 verificações (16 operações × 256 valores de A × 256 valores de B). Sem essa opção são 1.600 verificações dirigidas, com zero, máximos, estouro, subtração abaixo de zero, divisão com resto e padrões alternados. Use `--waves` para gerar SHM sem abrir a interface. A abertura no SimVision usa a bateria dirigida no exemplo acima para facilitar a leitura.
+Com `--exaustivo` são 1.048.576 verificações (16 operações × 256 valores de A × 256 valores de B). Sem essa opção são 1.600 verificações dirigidas, com zero, máximos, estouro, subtração abaixo de zero, divisão com resto e padrões alternados. Use `--waves` para gerar SHM sem abrir a interface.
 
 ## Síntese nas duas tecnologias
 
@@ -87,4 +87,4 @@ Cada execução compila a netlist da tecnologia, os modelos Verilog das células
 
 Consulte `backend/simulation/<alvo>/logs/` para o alvo `rtl`, `45nm` ou `180nm`. Uma execução aprovada imprime a contagem de testes, `Erros encontrados: 0` e `SIMULACAO CONCLUIDA COM SUCESSO`. Uma divergência mostra o modo, a seleção, os operandos e os valores esperado e obtido para os primeiros 20 erros. O testbench conta todas as divergências e encerra com `$fatal` se houver erro.
 
-O RTL foi verificado no Verilator em modo dirigido (1.600 testes) e exaustivo (1.048.576 testes), ambos com zero erros. A execução de Genus e Xcelium continua pendente no ambiente do laboratório.
+O RTL foi verificado no Verilator em modo dirigido (1.600 testes) e exaustivo (1.048.576 testes), ambos com zero erros. 
